@@ -25,7 +25,7 @@ This is a simple **Spring Boot CRUD application** that demonstrates how to perfo
 ---
 
 ## 🧱 Project Structure
-
+```
 com.example.springbootcruduser
 │
 ├── controller
@@ -44,7 +44,7 @@ com.example.springbootcruduser
 │ └── UserDto.java
 │
 └── SpringbootCrudUserApplication.java
-
+```
 //Update application.properties:
 spring.datasource.url=jdbc:mysql://localhost:3306/crud_db
 spring.datasource.username=root
